@@ -1,0 +1,60 @@
+package DatePicker;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class DatePick {
+
+	public static void main(String[] args) throws InterruptedException
+	{
+		String month = "June";
+		String year = "2027";
+		String date = "24";
+	
+		WebDriver driver= new ChromeDriver();
+		driver.get("https://jqueryui.com/datepicker/");
+		driver.manage().window().maximize();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		
+		//Switch to frame
+		driver.switchTo().frame(driver.findElement(By.className("demo-frame")));
+		driver.findElement(By.xpath("//*[@id=\"datepicker\"]")).click();	
+		
+		WebElement monthEle = driver.findElement(By.xpath("//div[@class=\"ui-datepicker-title\"]//span[@class=\"ui-datepicker-month\"]"));
+		WebElement yearEle = driver.findElement(By.xpath("//div[@class=\"ui-datepicker-title\"]//span[@class=\"ui-datepicker-year\"]"));
+		
+		
+		
+        while(true)
+        {
+        	
+        	if(month.equals(monthEle.getText()) && year.equals(yearEle.getText()))
+        	{
+        		break;
+        	}
+        	
+        	else if((Integer.parseInt(year))>((Integer.parseInt(yearEle.getText()))))
+        	{
+        		Thread.sleep(5000);
+        		WebElement next = driver.findElement(By.xpath("//*[@id=\"ui-datepicker-div\"]/div/a[2]/span"));
+        		next.click();        		
+        	}
+        	
+        	else
+        	{
+        		Thread.sleep(5000);
+        		WebElement previous = driver.findElement(By.xpath("//*[@id=\"ui-datepicker-div\"]/div/a[1]/span"));
+        		previous.click();
+        	}
+        	
+        }
+		
+		
+
+	}
+
+}

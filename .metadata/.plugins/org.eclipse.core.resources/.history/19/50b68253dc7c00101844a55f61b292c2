@@ -1,0 +1,26 @@
+package Learning;
+
+import java.util.TreeSet;
+
+public class AscendingOrders {
+
+	public static void main(String[] args) 
+	{
+		
+		  int[]  value= {23,10,6,98,12,34,02,53};
+		
+		  for(int i=0; i<value.length; i++)
+		  {
+			  TreeSet ts= new TreeSet();
+			  ts.add(value[i]);
+			  System.out.print(ts);
+			 		  
+		  }
+		  
+		 
+		
+		
+
+	}
+
+}

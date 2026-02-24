@@ -1,0 +1,17 @@
+package PolymorphismLearn;
+
+public class ChildRef
+{
+	
+	public void m1()
+	{
+		System.out.println("I am Child with no argument");
+		
+	}
+	
+	public void m1(int a)
+	{
+		System.out.println("I am Child with single argument");
+	}
+
+}

@@ -1,0 +1,37 @@
+package DatePicker;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Point;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class DatePickers {
+
+	public static void main(String[] args) 
+	{
+	
+		WebDriver driver = new ChromeDriver();
+		driver.get("https://testautomationpractice.blogspot.com/");
+		driver.manage().window().maximize();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		
+		driver.findElement(By.xpath("//div/input[@id=\"start-date\"]")).click();
+		WebElement calendarIcon = driver.findElement(By.className("calendar-icon"));
+		Point location = calendarIcon.getLocation();
+
+		System.out.println("X coordinate: " + location.getX());
+		System.out.println("Y coordinate: " + location.getY());
+		
+		
+		
+		
+		
+		
+		
+
+	}
+
+}

@@ -1,0 +1,16 @@
+package Learning;
+
+import java.util.Collections;
+
+public class Palandrom {
+
+	public static void main(String[] args)
+	{
+	
+		String[] word= {"Wilfred"};
+		System.out.println(word[5]);
+		
+
+	}
+
+}

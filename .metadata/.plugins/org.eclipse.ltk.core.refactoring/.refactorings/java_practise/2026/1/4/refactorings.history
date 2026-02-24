@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;InterviewLearn.StringBuffer&apos; to &apos;StringReverse&apos;&#x0D;&#x0A;- Original project: &apos;java_practise&apos;&#x0D;&#x0A;- Original element: &apos;InterviewLearn.StringBuffer&apos;&#x0D;&#x0A;- Renamed element: &apos;InterviewLearn.StringReverse&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;StringBuffer&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;InterviewLearn{StringBuffer.java[StringBuffer" matchStrategy="1" name="StringReverse" qualified="false" references="true" similarDeclarations="false" stamp="1769150188061" textual="false" version="1.0"/>
+</session>

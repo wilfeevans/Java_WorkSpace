@@ -1,0 +1,30 @@
+package DatePicker;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class DatePickers {
+
+	public static void main(String[] args) 
+	{
+	
+		WebDriver driver = new ChromeDriver();
+		driver.get("https://testautomationpractice.blogspot.com/");
+		driver.manage().window().maximize();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		JavascriptExecutor js = (JavascriptExecutor) driver;
+		WebElement startDate = driver.findElement(By.id("start-date"));
+
+		// Set value directly — format must be yyyy-MM-dd
+		js.executeScript("arguments[0].value = '2028-02-29';", startDate);
+		js.executeScript("arguments[0].dispatchEvent(new Event('change', { bubbles: true }));", startDate);
+		
+		
+	}
+
+}

@@ -1,0 +1,49 @@
+package PrintWriter;
+
+import java.io.BufferedReader;
+import java.io.FileReader;
+import java.io.IOException;
+import java.io.PrintWriter;
+
+public class FileDataComparison {
+
+	public static void main(String[] args) throws IOException 
+	{
+	
+		PrintWriter pw1= new PrintWriter("C:\\Users\\wilfr\\OneDrive\\Desktop\\sample.txt");
+		PrintWriter pw2= new PrintWriter("C:\\Users\\wilfr\\OneDrive\\Desktopsample123.txt ");
+		
+	    BufferedReader br1= new BufferedReader(new FileReader("C:\\Users\\wilfr\\OneDrive\\Desktop\\abc.txt"));
+	    BufferedReader br2= new BufferedReader(new FileReader("C:\\Users\\wilfr\\OneDrive\\Desktop\\123.txt"));
+	    
+	    
+	   
+	    while(br1!=null || br2!=null)
+	    {
+	    	String s1=br1.readLine();
+	 	    String s2=br2.readLine();
+	    	if(s1!=null && s1.equals(s2))
+	    	{
+	    		pw1.println(s2);
+	    		
+	    	}
+	    		
+	      else
+	    {
+	    	pw2.println(s1);
+	    	
+	    }
+	    
+	    }
+	
+		pw1.close();
+		pw2.close();
+		System.out.println("File copied successfully");
+		
+		
+		
+		
+
+	}
+
+}

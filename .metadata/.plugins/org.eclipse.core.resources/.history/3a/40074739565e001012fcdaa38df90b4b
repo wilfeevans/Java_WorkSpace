@@ -1,0 +1,18 @@
+package PolymorphismLearn;
+
+public class ParentRef
+{
+
+	public void parent()
+	{
+		
+		System.out.println("I am Parent no argument");
+	}
+	
+	public void parent(int a)
+	{
+		
+		System.out.println("I am Parent with single argument");
+	}
+	
+}
